@@ -1,0 +1,109 @@
+Commit,Round (0 is warm-up),Action,Source,Panel orderOut returned (ms),Isolated NSTextView insertion (ms),Visible text conversion (ms),History update (ms)
+667ec16b,0,Return,Short text,18.1007,104.4286,,0.2659
+667ec16b,0,Return,Formatted,1.3608,87.7107,,0.2105
+667ec16b,0,Shift+Return,Short text,1.5893,83.3938,,0.3239
+667ec16b,0,Shift+Return,Formatted,2.0536,86.6588,0.1538,0.3872
+667ec16b,0,Global plain text,Short text,,107.6415,0.0194,
+667ec16b,0,Global plain text,Formatted,,84.3727,0.1417,
+667ec16b,1,Return,Short text,1.9897,88.2645,,0.4171
+667ec16b,1,Return,Formatted,2.8317,87.2465,,0.6318
+667ec16b,1,Shift+Return,Short text,1.5209,86.8662,,0.3338
+667ec16b,1,Shift+Return,Formatted,1.8437,84.8176,0.1194,0.3437
+667ec16b,1,Global plain text,Short text,,83.1506,0.0177,
+667ec16b,1,Global plain text,Formatted,,87.4318,0.13,
+667ec16b,2,Return,Short text,1.447,86.3155,,0.246
+667ec16b,2,Return,Formatted,1.4712,83.36,,0.2767
+667ec16b,2,Shift+Return,Short text,1.749,87.474,,0.3679
+667ec16b,2,Shift+Return,Formatted,1.8711,84.7525,0.1275,0.3646
+667ec16b,2,Global plain text,Short text,,84.5001,0.0262,
+667ec16b,2,Global plain text,Formatted,,84.3305,0.2147,
+667ec16b,3,Return,Short text,1.5711,84.3682,,0.3879
+667ec16b,3,Return,Formatted,1.7412,84.0251,,0.3103
+667ec16b,3,Shift+Return,Short text,1.6332,85.4855,,0.3455
+667ec16b,3,Shift+Return,Formatted,1.9663,88.305,0.1237,0.3972
+667ec16b,3,Global plain text,Short text,,85.3728,0.0272,
+667ec16b,3,Global plain text,Formatted,,88.9763,0.2228,
+667ec16b,4,Return,Short text,1.6793,84.1148,,0.3331
+667ec16b,4,Return,Formatted,1.9371,84.1964,,0.4436
+667ec16b,4,Shift+Return,Short text,1.5392,84.5049,,0.3223
+667ec16b,4,Shift+Return,Formatted,1.9703,85.5068,0.1197,0.3935
+667ec16b,4,Global plain text,Short text,,85.6093,0.0382,
+667ec16b,4,Global plain text,Formatted,,84.0614,0.2025,
+667ec16b,5,Return,Short text,1.6992,83.553,,0.3796
+667ec16b,5,Return,Formatted,1.9589,83.5942,,0.4353
+667ec16b,5,Shift+Return,Short text,1.713,84.4047,,0.356
+667ec16b,5,Shift+Return,Formatted,2.0426,85.8612,0.1384,0.4507
+667ec16b,5,Global plain text,Short text,,85.2347,0.0205,
+667ec16b,5,Global plain text,Formatted,,87.1171,0.166,
+667ec16b,6,Return,Short text,1.9156,85.7961,,0.4298
+667ec16b,6,Return,Formatted,2.0608,85.2983,,0.4203
+667ec16b,6,Shift+Return,Short text,1.671,85.2831,,0.3528
+667ec16b,6,Shift+Return,Formatted,2.0685,85.8672,0.144,0.4189
+667ec16b,6,Global plain text,Short text,,87.2137,0.0251,
+667ec16b,6,Global plain text,Formatted,,83.5591,0.1884,
+667ec16b,7,Return,Short text,1.5864,88.38,,0.3386
+667ec16b,7,Return,Formatted,2.5007,86.0197,,0.4686
+667ec16b,7,Shift+Return,Short text,1.6817,84.8189,,0.3533
+667ec16b,7,Shift+Return,Formatted,1.7534,83.8545,0.1209,0.4071
+667ec16b,7,Global plain text,Short text,,85.4679,0.0169,
+667ec16b,7,Global plain text,Formatted,,83.257,0.1631,
+667ec16b,8,Return,Short text,2.1652,87.7719,,0.4753
+667ec16b,8,Return,Formatted,2.2774,88.743,,0.4188
+667ec16b,8,Shift+Return,Short text,1.6235,83.1587,,0.3017
+667ec16b,8,Shift+Return,Formatted,1.7093,86.1664,0.1129,0.3235
+667ec16b,8,Global plain text,Short text,,84.0841,0.0281,
+667ec16b,8,Global plain text,Formatted,,89.2479,0.1987,
+24b6ef97,0,Return,Short text,0.9557,24.4955,,0.2653
+24b6ef97,0,Return,Formatted,0.7828,2.1747,,0.1957
+24b6ef97,0,Shift+Return,Short text,0.9255,1.639,,0.2181
+24b6ef97,0,Shift+Return,Formatted,0.743,2.3299,0.8711,0.2608
+24b6ef97,0,Global plain text,Short text,,13.3258,0.0145,
+24b6ef97,0,Global plain text,Formatted,,1.3605,0.0692,
+24b6ef97,1,Return,Short text,0.964,1.7675,,0.2708
+24b6ef97,1,Return,Formatted,0.947,1.8859,,0.269
+24b6ef97,1,Shift+Return,Short text,0.9203,1.6804,,0.2626
+24b6ef97,1,Shift+Return,Formatted,0.7979,1.5345,0.0792,0.2331
+24b6ef97,1,Global plain text,Short text,,1.3234,0.0099,
+24b6ef97,1,Global plain text,Formatted,,1.2427,0.066,
+24b6ef97,2,Return,Short text,1.1016,2.3315,,0.3581
+24b6ef97,2,Return,Formatted,0.9884,1.9653,,0.2737
+24b6ef97,2,Shift+Return,Short text,0.9005,1.6418,,0.2666
+24b6ef97,2,Shift+Return,Formatted,0.9527,1.8065,0.093,0.2605
+24b6ef97,2,Global plain text,Short text,,1.2057,0.0103,
+24b6ef97,2,Global plain text,Formatted,,1.0265,0.0743,
+24b6ef97,3,Return,Short text,1.044,1.7573,,0.2583
+24b6ef97,3,Return,Formatted,1.0907,1.875,,0.2206
+24b6ef97,3,Shift+Return,Short text,0.811,1.476,,0.2291
+24b6ef97,3,Shift+Return,Formatted,1.0921,2.058,0.0958,0.3069
+24b6ef97,3,Global plain text,Short text,,1.343,0.0123,
+24b6ef97,3,Global plain text,Formatted,,1.3018,0.0805,
+24b6ef97,4,Return,Short text,1.1968,2.383,,0.3509
+24b6ef97,4,Return,Formatted,0.8978,1.7175,,0.2179
+24b6ef97,4,Shift+Return,Short text,0.8394,1.5144,,0.2644
+24b6ef97,4,Shift+Return,Formatted,0.8398,1.7439,0.0833,0.2947
+24b6ef97,4,Global plain text,Short text,,1.2023,0.0112,
+24b6ef97,4,Global plain text,Formatted,,1.455,0.0846,
+24b6ef97,5,Return,Short text,0.9657,1.8747,,0.3011
+24b6ef97,5,Return,Formatted,0.9515,2.1312,,0.3201
+24b6ef97,5,Shift+Return,Short text,0.7277,1.3816,,0.2047
+24b6ef97,5,Shift+Return,Formatted,0.9265,1.8193,0.0947,0.1856
+24b6ef97,5,Global plain text,Short text,,0.9768,0.0083,
+24b6ef97,5,Global plain text,Formatted,,0.9171,0.0512,
+24b6ef97,6,Return,Short text,1.0835,2.1162,,0.3532
+24b6ef97,6,Return,Formatted,1.2455,2.2307,,0.2909
+24b6ef97,6,Shift+Return,Short text,1.161,2.0469,,0.2895
+24b6ef97,6,Shift+Return,Formatted,1.1183,1.9544,0.0809,0.2737
+24b6ef97,6,Global plain text,Short text,,1.1642,0.0095,
+24b6ef97,6,Global plain text,Formatted,,1.1481,0.0617,
+24b6ef97,7,Return,Short text,1.2342,1.9872,,0.2875
+24b6ef97,7,Return,Formatted,1.0051,2.0646,,0.2859
+24b6ef97,7,Shift+Return,Short text,1.0405,1.8837,,0.2943
+24b6ef97,7,Shift+Return,Formatted,1.1807,2.2928,0.1088,0.3408
+24b6ef97,7,Global plain text,Short text,,1.3751,0.0116,
+24b6ef97,7,Global plain text,Formatted,,1.1823,0.0717,
+24b6ef97,8,Return,Short text,1.4607,2.7132,,0.4197
+24b6ef97,8,Return,Formatted,0.9538,1.8587,,0.2697
+24b6ef97,8,Shift+Return,Short text,1.1536,2.07,,0.2998
+24b6ef97,8,Shift+Return,Formatted,1.041,2.0044,0.1058,0.2993
+24b6ef97,8,Global plain text,Short text,,1.209,0.0107,
+24b6ef97,8,Global plain text,Formatted,,1.1741,0.0758,
